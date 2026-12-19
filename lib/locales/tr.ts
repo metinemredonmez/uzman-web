@@ -30,7 +30,7 @@ export const tr = {
     appStoreTop: "App Store'dan",
     appStoreBottom: "İndirin",
     playTop: "Google Play'den",
-    playBottom: "Edinin",
+    playBottom: "İndirin",
   },
   features: {
     kicker: "neden uzman umre?",

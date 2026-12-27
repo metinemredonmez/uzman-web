@@ -9,9 +9,14 @@ uzmanumre.com / uzmanumre.com.tr — Uzman Umre uygulamasının çok dilli tanı
 ## Lokal geliştirme
 
 ```bash
+gh repo clone metinemredonmez/uzman-web
+cd uzman-web
+npm ci
 npm run dev          # http://localhost:3000
 npm run build && npm start
 ```
+
+Site `.env` dosyası istemez.
 
 ### Docker (yalnızca lokal — prod'da Docker YOK)
 
